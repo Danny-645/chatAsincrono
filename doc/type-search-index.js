@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"socketsDRBM","l":"ClienteChat"},{"p":"socketsDRBM","l":"ServidorChat"}];updateSearchResults();
